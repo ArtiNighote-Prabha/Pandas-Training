@@ -1,0 +1,37 @@
+[
+    {
+        "Employee_ID":101,
+        "Name":"Amit",
+        "Department":"IT",
+        "Salary":45000,
+        "Joining_Date":"2024-01-15"
+    },
+    {
+        "Employee_ID":102,
+        "Name":"Priya",
+        "Department":"HR",
+        "Salary":38000,
+        "Joining_Date":"2023-06-20"
+    },
+    {
+        "Employee_ID":103,
+        "Name":"Rahul",
+        "Department":"Finance",
+        "Salary":52000,
+        "Joining_Date":"2022-11-10"
+    },
+    {
+        "Employee_ID":104,
+        "Name":"Sneha",
+        "Department":"IT",
+        "Salary":48000,
+        "Joining_Date":"2024-03-05"
+    },
+    {
+        "Employee_ID":105,
+        "Name":"Neha",
+        "Department":"Marketing",
+        "Salary":42000,
+        "Joining_Date":"2023-09-12"
+    }
+]
