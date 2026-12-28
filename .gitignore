@@ -1,0 +1,11 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+*.pyc
+*.db
+*.parquet
+superstore_*.xlsx
+superstore_*.json
+superstore_*.txt
+superstore_*.csv
